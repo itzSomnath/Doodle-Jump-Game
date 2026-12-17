@@ -37,8 +37,9 @@ source code.
 
 ## Controls
 
-Check the in-game instructions or the project source code for the
-controls implemented in this version.
+-   **Keyboard:** left and right arrow keys.
+-   **Phone / tablet:** touch and hold the left or right half of the
+    screen to move; lift your finger to stop.
 
 ## Built With
 
@@ -66,7 +67,6 @@ structure.*
 -   Add a score and high-score display.
 -   Introduce different platform types and challenges.
 -   Add sound effects and background music.
--   Improve mobile and keyboard controls.
 -   Add a start screen, pause option, and game-over screen.
 
 ## Author
